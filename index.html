@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Technology and gadgets </title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Technology & Gadgets — Classroom Suite</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <!-- Top Bar -->
+  <header class="topbar">
+    <button class="back-btn" id="backBtn" aria-label="Back to main menu" hidden>← Back</button>
+    <h1 class="app-title">Technology & Gadgets — Classroom</h1>
+  </header>
+
+  <!-- Main Menu (Mode Selection) -->
+  <main id="modeMenu" class="screen visible" role="main" aria-labelledby="modeTitle">
+    <h2 id="modeTitle" class="menu-title">Choose a Mode</h2>
+    <div class="menu-grid two">
+      <button class="menu-btn big" data-mode="flashcards">📇 Flashcards</button>
+      <button class="menu-btn big" data-mode="speaking">🗣️ Speaking</button>
+      <button class="menu-btn big" data-mode="spelling">🅰️ Spelling Bee</button>
+      <button class="menu-btn big" data-mode="fill">🧩 Fill in the Gap</button>
+    </div>
+  </main>
+
+  <!-- Workspace (one screen for all modes) -->
+  <section id="workspace" class="screen" aria-live="polite">
+    <div class="mode-header">
+      <h2 id="modeName" class="mode-title">—</h2>
+      <div id="categoryRow" class="category-row"><!-- injected --></div>
+    </div>
+
+    <!-- Shared card area; content varies by mode -->
+    <div class="card" id="card" tabindex="0" aria-describedby="definition">
+      <!-- FLASHCARDS / SPEAKING -->
+      <div class="term" id="term">—</div>
+      <div class="definition" id="definition" hidden>—</div>
+
+      <!-- SPELLING BEE -->
+      <div id="spellingWrap" class="spelling" hidden>
+        <div class="sp-def" id="spDef">—</div>
+        <div class="slots" id="slots"></div>
+        <div class="bank" id="bank"></div>
+        <div class="sp-status" id="spStatus" role="status" aria-live="polite"></div>
+      </div>
+
+      <!-- FILL IN THE GAP -->
+      <div id="fillWrap" class="fill" hidden>
+        <div class="fill-sentence" id="fillSentence">—</div>
+        <div class="fill-options" id="fillOptions"></div>
+        <div class="fill-status" id="fillStatus" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="controls" id="controls">
+      <button id="prevBtn" class="nav-btn" aria-label="Previous">Previous</button>
+      <div class="counter" id="counter">1 / 1</div>
+      <button id="checkBtn" class="nav-btn secondary" hidden>Check</button>
+      <button id="nextBtn" class="nav-btn" aria-label="Next">Next</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+  <div class="more-wrapper">
+  <a 
+    class="more-btn" 
+    href="https://www.teacherspayteachers.com/store/alma-english" 
+    target="_blank" 
+    rel="noopener"
+  >
+    🛒 More Materials
+  </a>
+</div>
+</body>
+</body>
+</html>
+  <script  src="./script.js"></script>
+
+</body>
+</html>
